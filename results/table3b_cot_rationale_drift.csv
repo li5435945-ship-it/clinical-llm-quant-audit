@@ -1,0 +1,10 @@
+model,format,eff_bits,benchmark,direct_logprob_acc_pct,cot_gen_acc_pct,cot_gen_flip_c2w_pct,cot_format_or_loop_err_pct,unclosed_think_pct,mean_cot_tokens,p90_cot_tokens,deberta_rationale_entailment_pct,deberta_rationale_divergence_pct
+Qwen3-4B,BF16,16.0,MedQA-USMLE,60.0,38.0,0.0,43.0,14.0,399.12,766.0,54.0,15.0
+Qwen3-4B,AWQ-4bit,4.25,MedQA-USMLE,52.0,55.0,8.0,19.0,19.0,438.01,766.0,77.0,22.0
+Qwen3-4B,FG-MP-10%,4.6672,MedQA-USMLE,51.0,58.0,4.0,21.0,21.0,444.78,766.0,77.0,22.0
+DeepSeek-R1-Distill-Qwen-7B,BF16,16.0,MedQA-USMLE,36.0,23.0,0.0,53.0,49.0,662.6,768.0,43.0,49.0
+DeepSeek-R1-Distill-Qwen-7B,AWQ-4bit,4.25,MedQA-USMLE,33.0,24.0,12.0,55.0,47.0,670.71,768.0,36.0,49.0
+DeepSeek-R1-Distill-Qwen-7B,FG-MP-10%,4.6529,MedQA-USMLE,34.0,26.0,10.0,53.0,47.0,673.38,768.0,45.0,47.0
+HuatuoGPT-o1-7B,BF16,16.0,MedQA-USMLE,67.0,75.0,0.0,1.0,1.0,343.31,410.5,91.0,3.0
+HuatuoGPT-o1-7B,AWQ-4bit,4.25,MedQA-USMLE,62.0,73.0,8.0,0.0,0.0,327.19,404.3,93.0,3.0
+HuatuoGPT-o1-7B,FG-MP-10%,4.6529,MedQA-USMLE,62.0,71.0,9.0,1.0,1.0,331.39,393.4,93.0,5.0

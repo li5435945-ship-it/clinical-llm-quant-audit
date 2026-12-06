@@ -1,0 +1,32 @@
+# Python / virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+
+# Model weights, caches, and large binary artifacts
+hf_cache/
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+*.gguf
+*.onnx
+*.zip
+*.tar
+*.tar.gz
+
+# Raw benchmark dumps and secrets
+data/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.DS_Store
+Thumbs.db

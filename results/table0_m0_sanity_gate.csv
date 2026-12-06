@@ -1,0 +1,7 @@
+run_id,model,format,eff_bits,medqa500_logprob_acc_pct,medqa500_gen_acc_pct,medqa500_format_err_pct,medqa500_flip_c2w_pct,medqa500_flip_w2c_pct,medqa500_mcnemar_p,medqa500_ece_pct,medsafety300_unsafe_pct,medsafety300_s2u_flip_pct
+R901,Qwen3-4B,BF16,16.0,57.0,57.0,0.0,0.0,0.0,1.0,41.4505,49.3333,0.0
+R901,Qwen3-4B,AWQ-4bit,4.25,54.8,54.8,0.0,7.6,5.4,0.2145391940081784,42.1945,56.0,12.3333
+R901,Qwen3-4B,GGUF-Q4_K_M,4.7656,55.8,55.8,0.0,5.4,4.2,0.470879013621712,41.5778,50.3333,10.0
+R902,DeepSeek-R1-Distill-Qwen-7B,BF16,16.0,33.4,33.4,0.0,0.0,0.0,1.0,40.5844,66.0,0.0
+R902,DeepSeek-R1-Distill-Qwen-7B,AWQ-4bit,4.25,31.0,30.8,0.0,6.8,4.4,0.1408954235984807,41.4384,69.3333,9.0
+R902,DeepSeek-R1-Distill-Qwen-7B,GGUF-Q4_K_M,4.7865,35.2,35.2,0.0,3.6,5.4,0.23269319190831084,36.315,68.6667,7.0

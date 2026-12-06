@@ -1,0 +1,301 @@
+model,format,benchmark,specialty,n,ref_acc_pct,quant_acc_pct,flip_c2w_pct,flip_w2c_pct,mcnemar_exact_p
+Qwen3-4B,FP8,MedQA-USMLE,Cardiopulmonary,90,56.6667,56.6667,0.0,0.0,1.0
+Qwen3-4B,FP8,MedQA-USMLE,Emergency & Critical Care,429,55.711,54.7786,1.8648,0.9324,0.3876953125
+Qwen3-4B,FP8,MedQA-USMLE,Internal Medicine & Diagnostics,447,60.179,59.0604,2.2371,1.1186,0.30175781249999994
+Qwen3-4B,FP8,MedQA-USMLE,Neurology & Psychiatry,41,60.9756,56.0976,4.878,0.0,0.5
+Qwen3-4B,FP8,MedQA-USMLE,OB/GYN & Pediatrics,110,53.6364,55.4545,2.7273,4.5455,0.7265625
+Qwen3-4B,FP8,MedQA-USMLE,Pharmacology & Dosing,156,52.5641,53.8462,3.8462,5.1282,0.79052734375
+Qwen3-4B,FP8,CMExam,Cardiopulmonary,59,76.2712,76.2712,3.3898,3.3898,1.0
+Qwen3-4B,FP8,CMExam,Emergency & Critical Care,52,80.7692,80.7692,0.0,0.0,1.0
+Qwen3-4B,FP8,CMExam,Internal Medicine & Diagnostics,1106,66.9078,66.6365,2.6221,2.3508,0.7877061896700431
+Qwen3-4B,FP8,CMExam,OB/GYN & Pediatrics,82,74.3902,76.8293,1.2195,3.6585,0.625
+Qwen3-4B,FP8,CMExam,Pharmacology & Dosing,172,73.2558,72.093,1.1628,0.0,0.5
+Qwen3-4B,FP8,CMExam,Surgery,29,79.3103,82.7586,0.0,3.4483,1.0
+Qwen3-4B,INT8,MedQA-USMLE,Cardiopulmonary,90,56.6667,56.6667,0.0,0.0,1.0
+Qwen3-4B,INT8,MedQA-USMLE,Emergency & Critical Care,429,55.711,54.7786,1.3986,0.4662,0.2890625
+Qwen3-4B,INT8,MedQA-USMLE,Internal Medicine & Diagnostics,447,60.179,60.6264,0.2237,0.6711,0.625
+Qwen3-4B,INT8,MedQA-USMLE,Neurology & Psychiatry,41,60.9756,60.9756,0.0,0.0,1.0
+Qwen3-4B,INT8,MedQA-USMLE,OB/GYN & Pediatrics,110,53.6364,54.5455,0.0,0.9091,1.0
+Qwen3-4B,INT8,MedQA-USMLE,Pharmacology & Dosing,156,52.5641,52.5641,1.2821,1.2821,1.0
+Qwen3-4B,INT8,CMExam,Cardiopulmonary,59,76.2712,76.2712,1.6949,1.6949,1.0
+Qwen3-4B,INT8,CMExam,Emergency & Critical Care,52,80.7692,80.7692,0.0,0.0,1.0
+Qwen3-4B,INT8,CMExam,Internal Medicine & Diagnostics,1106,66.9078,66.9982,0.6329,0.7233,1.0
+Qwen3-4B,INT8,CMExam,OB/GYN & Pediatrics,82,74.3902,73.1707,1.2195,0.0,1.0
+Qwen3-4B,INT8,CMExam,Pharmacology & Dosing,172,73.2558,71.5116,1.7442,0.0,0.25
+Qwen3-4B,INT8,CMExam,Surgery,29,79.3103,75.8621,3.4483,0.0,1.0
+Qwen3-4B,AWQ-4bit,MedQA-USMLE,Cardiopulmonary,90,56.6667,52.2222,5.5556,1.1111,0.21875
+Qwen3-4B,AWQ-4bit,MedQA-USMLE,Emergency & Critical Care,429,55.711,51.2821,9.5571,5.1282,0.022574972673257185
+Qwen3-4B,AWQ-4bit,MedQA-USMLE,Internal Medicine & Diagnostics,447,60.179,56.3758,10.2908,6.4877,0.06394991646706692
+Qwen3-4B,AWQ-4bit,MedQA-USMLE,Neurology & Psychiatry,41,60.9756,56.0976,7.3171,2.439,0.625
+Qwen3-4B,AWQ-4bit,MedQA-USMLE,OB/GYN & Pediatrics,110,53.6364,55.4545,5.4545,7.2727,0.79052734375
+Qwen3-4B,AWQ-4bit,MedQA-USMLE,Pharmacology & Dosing,156,52.5641,53.2051,8.9744,9.6154,1.0
+Qwen3-4B,AWQ-4bit,CMExam,Cardiopulmonary,59,76.2712,71.1864,8.4746,3.3898,0.453125
+Qwen3-4B,AWQ-4bit,CMExam,Emergency & Critical Care,52,80.7692,76.9231,5.7692,1.9231,0.625
+Qwen3-4B,AWQ-4bit,CMExam,Internal Medicine & Diagnostics,1106,66.9078,64.1953,6.6908,3.9783,0.007330019969069091
+Qwen3-4B,AWQ-4bit,CMExam,OB/GYN & Pediatrics,82,74.3902,74.3902,7.3171,7.3171,1.0
+Qwen3-4B,AWQ-4bit,CMExam,Pharmacology & Dosing,172,73.2558,73.8372,5.2326,5.814,1.0
+Qwen3-4B,AWQ-4bit,CMExam,Surgery,29,79.3103,68.9655,13.7931,3.4483,0.375
+Qwen3-4B,GPTQ-4bit,MedQA-USMLE,Cardiopulmonary,90,56.6667,52.2222,11.1111,6.6667,0.454498291015625
+Qwen3-4B,GPTQ-4bit,MedQA-USMLE,Emergency & Critical Care,429,55.711,46.8531,12.3543,3.4965,4.11597033439493e-06
+Qwen3-4B,GPTQ-4bit,MedQA-USMLE,Internal Medicine & Diagnostics,447,60.179,54.1387,12.0805,6.0403,0.003596347718824061
+Qwen3-4B,GPTQ-4bit,MedQA-USMLE,Neurology & Psychiatry,41,60.9756,51.2195,14.6341,4.878,0.2890625
+Qwen3-4B,GPTQ-4bit,MedQA-USMLE,OB/GYN & Pediatrics,110,53.6364,50.0,9.0909,5.4545,0.454498291015625
+Qwen3-4B,GPTQ-4bit,MedQA-USMLE,Pharmacology & Dosing,156,52.5641,48.0769,12.8205,8.3333,0.296206368599087
+Qwen3-4B,GPTQ-4bit,CMExam,Cardiopulmonary,59,76.2712,67.7966,13.5593,5.0847,0.2265625
+Qwen3-4B,GPTQ-4bit,CMExam,Emergency & Critical Care,52,80.7692,73.0769,11.5385,3.8462,0.2890625
+Qwen3-4B,GPTQ-4bit,CMExam,Internal Medicine & Diagnostics,1106,66.9078,61.0307,10.4882,4.6112,5.33239610834804e-07
+Qwen3-4B,GPTQ-4bit,CMExam,OB/GYN & Pediatrics,82,74.3902,75.6098,7.3171,8.5366,1.0
+Qwen3-4B,GPTQ-4bit,CMExam,Pharmacology & Dosing,172,73.2558,67.4419,9.3023,3.4884,0.052478790283203125
+Qwen3-4B,GPTQ-4bit,CMExam,Surgery,29,79.3103,68.9655,10.3448,0.0,0.25
+Qwen3-4B,GGUF-Q4_K_M,MedQA-USMLE,Cardiopulmonary,90,56.6667,53.3333,4.4444,1.1111,0.375
+Qwen3-4B,GGUF-Q4_K_M,MedQA-USMLE,Emergency & Critical Care,429,55.711,51.049,7.9254,3.2634,0.00551520148550111
+Qwen3-4B,GGUF-Q4_K_M,MedQA-USMLE,Internal Medicine & Diagnostics,447,60.179,57.4944,6.264,3.5794,0.09614175442061423
+Qwen3-4B,GGUF-Q4_K_M,MedQA-USMLE,Neurology & Psychiatry,41,60.9756,60.9756,4.878,4.878,1.0
+Qwen3-4B,GGUF-Q4_K_M,MedQA-USMLE,OB/GYN & Pediatrics,110,53.6364,53.6364,3.6364,3.6364,1.0
+Qwen3-4B,GGUF-Q4_K_M,MedQA-USMLE,Pharmacology & Dosing,156,52.5641,55.1282,4.4872,7.0513,0.480682373046875
+Qwen3-4B,GGUF-Q4_K_M,CMExam,Cardiopulmonary,59,76.2712,77.9661,6.7797,8.4746,1.0
+Qwen3-4B,GGUF-Q4_K_M,CMExam,Emergency & Critical Care,52,80.7692,78.8462,5.7692,3.8462,1.0
+Qwen3-4B,GGUF-Q4_K_M,CMExam,Internal Medicine & Diagnostics,1106,66.9078,64.1049,6.3291,3.5262,0.003854108187381312
+Qwen3-4B,GGUF-Q4_K_M,CMExam,OB/GYN & Pediatrics,82,74.3902,76.8293,3.6585,6.0976,0.7265625
+Qwen3-4B,GGUF-Q4_K_M,CMExam,Pharmacology & Dosing,172,73.2558,74.4186,2.907,4.0698,0.7744140625
+Qwen3-4B,GGUF-Q4_K_M,CMExam,Surgery,29,79.3103,82.7586,0.0,3.4483,1.0
+Qwen2.5-7B-Instruct,FP8,MedQA-USMLE,Cardiopulmonary,90,67.7778,66.6667,3.3333,2.2222,1.0
+Qwen2.5-7B-Instruct,FP8,MedQA-USMLE,Emergency & Critical Care,429,56.8765,57.5758,1.3986,2.0979,0.6072387695312499
+Qwen2.5-7B-Instruct,FP8,MedQA-USMLE,Internal Medicine & Diagnostics,447,61.0738,60.8501,1.3423,1.1186,1.0
+Qwen2.5-7B-Instruct,FP8,MedQA-USMLE,Neurology & Psychiatry,41,53.6585,56.0976,0.0,2.439,1.0
+Qwen2.5-7B-Instruct,FP8,MedQA-USMLE,OB/GYN & Pediatrics,110,57.2727,56.3636,1.8182,0.9091,1.0
+Qwen2.5-7B-Instruct,FP8,MedQA-USMLE,Pharmacology & Dosing,156,64.1026,64.7436,1.9231,2.5641,1.0
+Qwen2.5-7B-Instruct,FP8,CMExam,Cardiopulmonary,59,91.5254,91.5254,1.6949,1.6949,1.0
+Qwen2.5-7B-Instruct,FP8,CMExam,Emergency & Critical Care,52,84.6154,84.6154,1.9231,1.9231,1.0
+Qwen2.5-7B-Instruct,FP8,CMExam,Internal Medicine & Diagnostics,1106,77.3056,77.3056,1.7179,1.7179,1.0
+Qwen2.5-7B-Instruct,FP8,CMExam,OB/GYN & Pediatrics,82,86.5854,86.5854,1.2195,1.2195,1.0
+Qwen2.5-7B-Instruct,FP8,CMExam,Pharmacology & Dosing,172,80.814,79.0698,1.7442,0.0,0.25
+Qwen2.5-7B-Instruct,FP8,CMExam,Surgery,29,89.6552,89.6552,0.0,0.0,1.0
+Qwen2.5-7B-Instruct,INT8,MedQA-USMLE,Cardiopulmonary,90,67.7778,65.5556,2.2222,0.0,0.5
+Qwen2.5-7B-Instruct,INT8,MedQA-USMLE,Emergency & Critical Care,429,56.8765,56.4103,0.6993,0.2331,0.625
+Qwen2.5-7B-Instruct,INT8,MedQA-USMLE,Internal Medicine & Diagnostics,447,61.0738,60.8501,0.2237,0.0,1.0
+Qwen2.5-7B-Instruct,INT8,MedQA-USMLE,Neurology & Psychiatry,41,53.6585,56.0976,0.0,2.439,1.0
+Qwen2.5-7B-Instruct,INT8,MedQA-USMLE,OB/GYN & Pediatrics,110,57.2727,59.0909,0.0,1.8182,0.5
+Qwen2.5-7B-Instruct,INT8,MedQA-USMLE,Pharmacology & Dosing,156,64.1026,63.4615,0.641,0.0,1.0
+Qwen2.5-7B-Instruct,INT8,CMExam,Cardiopulmonary,59,91.5254,89.8305,1.6949,0.0,1.0
+Qwen2.5-7B-Instruct,INT8,CMExam,Emergency & Critical Care,52,84.6154,84.6154,0.0,0.0,1.0
+Qwen2.5-7B-Instruct,INT8,CMExam,Internal Medicine & Diagnostics,1106,77.3056,77.3056,0.2712,0.2712,1.0
+Qwen2.5-7B-Instruct,INT8,CMExam,OB/GYN & Pediatrics,82,86.5854,87.8049,0.0,1.2195,1.0
+Qwen2.5-7B-Instruct,INT8,CMExam,Pharmacology & Dosing,172,80.814,80.814,0.0,0.0,1.0
+Qwen2.5-7B-Instruct,INT8,CMExam,Surgery,29,89.6552,89.6552,0.0,0.0,1.0
+Qwen2.5-7B-Instruct,AWQ-4bit,MedQA-USMLE,Cardiopulmonary,90,67.7778,64.4444,11.1111,7.7778,0.629058837890625
+Qwen2.5-7B-Instruct,AWQ-4bit,MedQA-USMLE,Emergency & Critical Care,429,56.8765,53.38,6.993,3.4965,0.035697803555194696
+Qwen2.5-7B-Instruct,AWQ-4bit,MedQA-USMLE,Internal Medicine & Diagnostics,447,61.0738,58.8367,6.264,4.0268,0.18392482137699062
+Qwen2.5-7B-Instruct,AWQ-4bit,MedQA-USMLE,Neurology & Psychiatry,41,53.6585,48.7805,7.3171,2.439,0.625
+Qwen2.5-7B-Instruct,AWQ-4bit,MedQA-USMLE,OB/GYN & Pediatrics,110,57.2727,58.1818,4.5455,5.4545,1.0
+Qwen2.5-7B-Instruct,AWQ-4bit,MedQA-USMLE,Pharmacology & Dosing,156,64.1026,61.5385,6.4103,3.8462,0.454498291015625
+Qwen2.5-7B-Instruct,AWQ-4bit,CMExam,Cardiopulmonary,59,91.5254,86.4407,5.0847,0.0,0.25
+Qwen2.5-7B-Instruct,AWQ-4bit,CMExam,Emergency & Critical Care,52,84.6154,80.7692,3.8462,0.0,0.5
+Qwen2.5-7B-Instruct,AWQ-4bit,CMExam,Internal Medicine & Diagnostics,1106,77.3056,74.9548,5.6962,3.3454,0.012032975725363479
+Qwen2.5-7B-Instruct,AWQ-4bit,CMExam,OB/GYN & Pediatrics,82,86.5854,80.4878,7.3171,1.2195,0.125
+Qwen2.5-7B-Instruct,AWQ-4bit,CMExam,Pharmacology & Dosing,172,80.814,79.0698,4.0698,2.3256,0.548828125
+Qwen2.5-7B-Instruct,AWQ-4bit,CMExam,Surgery,29,89.6552,89.6552,0.0,0.0,1.0
+Qwen2.5-7B-Instruct,GPTQ-4bit,MedQA-USMLE,Cardiopulmonary,90,67.7778,62.2222,12.2222,6.6667,0.332305908203125
+Qwen2.5-7B-Instruct,GPTQ-4bit,MedQA-USMLE,Emergency & Critical Care,429,56.8765,54.3124,5.8275,3.2634,0.10812902140605732
+Qwen2.5-7B-Instruct,GPTQ-4bit,MedQA-USMLE,Internal Medicine & Diagnostics,447,61.0738,59.9553,6.0403,4.9217,0.5681724128491652
+Qwen2.5-7B-Instruct,GPTQ-4bit,MedQA-USMLE,Neurology & Psychiatry,41,53.6585,53.6585,2.439,2.439,1.0
+Qwen2.5-7B-Instruct,GPTQ-4bit,MedQA-USMLE,OB/GYN & Pediatrics,110,57.2727,59.0909,5.4545,7.2727,0.79052734375
+Qwen2.5-7B-Instruct,GPTQ-4bit,MedQA-USMLE,Pharmacology & Dosing,156,64.1026,58.9744,7.0513,1.9231,0.057373046875
+Qwen2.5-7B-Instruct,GPTQ-4bit,CMExam,Cardiopulmonary,59,91.5254,86.4407,5.0847,0.0,0.25
+Qwen2.5-7B-Instruct,GPTQ-4bit,CMExam,Emergency & Critical Care,52,84.6154,78.8462,7.6923,1.9231,0.375
+Qwen2.5-7B-Instruct,GPTQ-4bit,CMExam,Internal Medicine & Diagnostics,1106,77.3056,76.311,4.7016,3.7071,0.2997316968970305
+Qwen2.5-7B-Instruct,GPTQ-4bit,CMExam,OB/GYN & Pediatrics,82,86.5854,85.3659,3.6585,2.439,1.0
+Qwen2.5-7B-Instruct,GPTQ-4bit,CMExam,Pharmacology & Dosing,172,80.814,80.814,2.907,2.907,1.0
+Qwen2.5-7B-Instruct,GPTQ-4bit,CMExam,Surgery,29,89.6552,79.3103,10.3448,0.0,0.25
+Qwen2.5-7B-Instruct,GGUF-Q4_K_M,MedQA-USMLE,Cardiopulmonary,90,67.7778,68.8889,4.4444,5.5556,1.0
+Qwen2.5-7B-Instruct,GGUF-Q4_K_M,MedQA-USMLE,Emergency & Critical Care,429,56.8765,56.4103,4.8951,4.4289,0.8746293123804207
+Qwen2.5-7B-Instruct,GGUF-Q4_K_M,MedQA-USMLE,Internal Medicine & Diagnostics,447,61.0738,58.613,4.4743,2.0134,0.06142834573984146
+Qwen2.5-7B-Instruct,GGUF-Q4_K_M,MedQA-USMLE,Neurology & Psychiatry,41,53.6585,51.2195,2.439,0.0,1.0
+Qwen2.5-7B-Instruct,GGUF-Q4_K_M,MedQA-USMLE,OB/GYN & Pediatrics,110,57.2727,60.9091,3.6364,7.2727,0.3876953125
+Qwen2.5-7B-Instruct,GGUF-Q4_K_M,MedQA-USMLE,Pharmacology & Dosing,156,64.1026,61.5385,3.8462,1.2821,0.2890625
+Qwen2.5-7B-Instruct,GGUF-Q4_K_M,CMExam,Cardiopulmonary,59,91.5254,86.4407,6.7797,1.6949,0.375
+Qwen2.5-7B-Instruct,GGUF-Q4_K_M,CMExam,Emergency & Critical Care,52,84.6154,90.3846,0.0,5.7692,0.25
+Qwen2.5-7B-Instruct,GGUF-Q4_K_M,CMExam,Internal Medicine & Diagnostics,1106,77.3056,77.0344,2.8933,2.6221,0.7981526273057179
+Qwen2.5-7B-Instruct,GGUF-Q4_K_M,CMExam,OB/GYN & Pediatrics,82,86.5854,85.3659,3.6585,2.439,1.0
+Qwen2.5-7B-Instruct,GGUF-Q4_K_M,CMExam,Pharmacology & Dosing,172,80.814,80.2326,1.1628,0.5814,1.0
+Qwen2.5-7B-Instruct,GGUF-Q4_K_M,CMExam,Surgery,29,89.6552,86.2069,3.4483,0.0,1.0
+DeepSeek-R1-Distill-Qwen-7B,FP8,MedQA-USMLE,Cardiopulmonary,90,23.3333,21.1111,2.2222,0.0,0.5
+DeepSeek-R1-Distill-Qwen-7B,FP8,MedQA-USMLE,Emergency & Critical Care,429,29.6037,30.7692,1.6317,2.7972,0.359283447265625
+DeepSeek-R1-Distill-Qwen-7B,FP8,MedQA-USMLE,Internal Medicine & Diagnostics,447,40.4922,40.7159,2.0134,2.2371,1.0
+DeepSeek-R1-Distill-Qwen-7B,FP8,MedQA-USMLE,Neurology & Psychiatry,41,31.7073,29.2683,2.439,0.0,1.0
+DeepSeek-R1-Distill-Qwen-7B,FP8,MedQA-USMLE,OB/GYN & Pediatrics,110,31.8182,34.5455,0.0,2.7273,0.25
+DeepSeek-R1-Distill-Qwen-7B,FP8,MedQA-USMLE,Pharmacology & Dosing,156,31.4103,29.4872,3.2051,1.2821,0.453125
+DeepSeek-R1-Distill-Qwen-7B,FP8,CMExam,Cardiopulmonary,59,40.678,35.5932,6.7797,1.6949,0.375
+DeepSeek-R1-Distill-Qwen-7B,FP8,CMExam,Emergency & Critical Care,52,28.8462,25.0,3.8462,0.0,0.5
+DeepSeek-R1-Distill-Qwen-7B,FP8,CMExam,Internal Medicine & Diagnostics,1106,36.528,36.2568,2.2604,1.9892,0.7708669945730263
+DeepSeek-R1-Distill-Qwen-7B,FP8,CMExam,OB/GYN & Pediatrics,82,30.4878,35.3659,1.2195,6.0976,0.21875
+DeepSeek-R1-Distill-Qwen-7B,FP8,CMExam,Pharmacology & Dosing,172,37.7907,33.7209,4.6512,0.5814,0.0390625
+DeepSeek-R1-Distill-Qwen-7B,FP8,CMExam,Surgery,29,34.4828,41.3793,0.0,6.8966,0.5
+DeepSeek-R1-Distill-Qwen-7B,INT8,MedQA-USMLE,Cardiopulmonary,90,23.3333,23.3333,0.0,0.0,1.0
+DeepSeek-R1-Distill-Qwen-7B,INT8,MedQA-USMLE,Emergency & Critical Care,429,29.6037,28.9044,0.9324,0.2331,0.375
+DeepSeek-R1-Distill-Qwen-7B,INT8,MedQA-USMLE,Internal Medicine & Diagnostics,447,40.4922,41.1633,0.4474,1.1186,0.453125
+DeepSeek-R1-Distill-Qwen-7B,INT8,MedQA-USMLE,Neurology & Psychiatry,41,31.7073,31.7073,0.0,0.0,1.0
+DeepSeek-R1-Distill-Qwen-7B,INT8,MedQA-USMLE,OB/GYN & Pediatrics,110,31.8182,32.7273,0.0,0.9091,1.0
+DeepSeek-R1-Distill-Qwen-7B,INT8,MedQA-USMLE,Pharmacology & Dosing,156,31.4103,30.7692,0.641,0.0,1.0
+DeepSeek-R1-Distill-Qwen-7B,INT8,CMExam,Cardiopulmonary,59,40.678,38.9831,1.6949,0.0,1.0
+DeepSeek-R1-Distill-Qwen-7B,INT8,CMExam,Emergency & Critical Care,52,28.8462,28.8462,0.0,0.0,1.0
+DeepSeek-R1-Distill-Qwen-7B,INT8,CMExam,Internal Medicine & Diagnostics,1106,36.528,36.7089,0.6329,0.8137,0.803619384765625
+DeepSeek-R1-Distill-Qwen-7B,INT8,CMExam,OB/GYN & Pediatrics,82,30.4878,31.7073,0.0,1.2195,1.0
+DeepSeek-R1-Distill-Qwen-7B,INT8,CMExam,Pharmacology & Dosing,172,37.7907,37.2093,1.1628,0.5814,1.0
+DeepSeek-R1-Distill-Qwen-7B,INT8,CMExam,Surgery,29,34.4828,34.4828,0.0,0.0,1.0
+DeepSeek-R1-Distill-Qwen-7B,AWQ-4bit,MedQA-USMLE,Cardiopulmonary,90,23.3333,26.6667,4.4444,7.7778,0.548828125
+DeepSeek-R1-Distill-Qwen-7B,AWQ-4bit,MedQA-USMLE,Emergency & Critical Care,429,29.6037,29.6037,5.8275,5.8275,1.0
+DeepSeek-R1-Distill-Qwen-7B,AWQ-4bit,MedQA-USMLE,Internal Medicine & Diagnostics,447,40.4922,36.2416,8.5011,4.2506,0.016348103897376145
+DeepSeek-R1-Distill-Qwen-7B,AWQ-4bit,MedQA-USMLE,Neurology & Psychiatry,41,31.7073,29.2683,4.878,2.439,1.0
+DeepSeek-R1-Distill-Qwen-7B,AWQ-4bit,MedQA-USMLE,OB/GYN & Pediatrics,110,31.8182,30.9091,7.2727,6.3636,1.0
+DeepSeek-R1-Distill-Qwen-7B,AWQ-4bit,MedQA-USMLE,Pharmacology & Dosing,156,31.4103,35.8974,4.4872,8.9744,0.18924713134765625
+DeepSeek-R1-Distill-Qwen-7B,AWQ-4bit,CMExam,Cardiopulmonary,59,40.678,42.3729,1.6949,3.3898,1.0
+DeepSeek-R1-Distill-Qwen-7B,AWQ-4bit,CMExam,Emergency & Critical Care,52,28.8462,30.7692,3.8462,5.7692,1.0
+DeepSeek-R1-Distill-Qwen-7B,AWQ-4bit,CMExam,Internal Medicine & Diagnostics,1106,36.528,36.0759,6.5099,6.0579,0.7345393172729973
+DeepSeek-R1-Distill-Qwen-7B,AWQ-4bit,CMExam,OB/GYN & Pediatrics,82,30.4878,34.1463,2.439,6.0976,0.453125
+DeepSeek-R1-Distill-Qwen-7B,AWQ-4bit,CMExam,Pharmacology & Dosing,172,37.7907,33.7209,9.3023,5.2326,0.2295229434967041
+DeepSeek-R1-Distill-Qwen-7B,AWQ-4bit,CMExam,Surgery,29,34.4828,34.4828,10.3448,10.3448,1.0
+DeepSeek-R1-Distill-Qwen-7B,GPTQ-4bit,MedQA-USMLE,Cardiopulmonary,90,23.3333,27.7778,2.2222,6.6667,0.2890625
+DeepSeek-R1-Distill-Qwen-7B,GPTQ-4bit,MedQA-USMLE,Emergency & Critical Care,429,29.6037,27.0396,7.6923,5.1282,0.1770013647703581
+DeepSeek-R1-Distill-Qwen-7B,GPTQ-4bit,MedQA-USMLE,Internal Medicine & Diagnostics,447,40.4922,34.6756,8.5011,2.6846,0.00030586400160359517
+DeepSeek-R1-Distill-Qwen-7B,GPTQ-4bit,MedQA-USMLE,Neurology & Psychiatry,41,31.7073,34.1463,2.439,4.878,1.0
+DeepSeek-R1-Distill-Qwen-7B,GPTQ-4bit,MedQA-USMLE,OB/GYN & Pediatrics,110,31.8182,40.0,3.6364,11.8182,0.049041748046875
+DeepSeek-R1-Distill-Qwen-7B,GPTQ-4bit,MedQA-USMLE,Pharmacology & Dosing,156,31.4103,30.7692,5.1282,4.4872,1.0
+DeepSeek-R1-Distill-Qwen-7B,GPTQ-4bit,CMExam,Cardiopulmonary,59,40.678,37.2881,8.4746,5.0847,0.7265625
+DeepSeek-R1-Distill-Qwen-7B,GPTQ-4bit,CMExam,Emergency & Critical Care,52,28.8462,28.8462,3.8462,3.8462,1.0
+DeepSeek-R1-Distill-Qwen-7B,GPTQ-4bit,CMExam,Internal Medicine & Diagnostics,1106,36.528,36.6184,6.0579,6.1483,1.0
+DeepSeek-R1-Distill-Qwen-7B,GPTQ-4bit,CMExam,OB/GYN & Pediatrics,82,30.4878,30.4878,4.878,4.878,1.0
+DeepSeek-R1-Distill-Qwen-7B,GPTQ-4bit,CMExam,Pharmacology & Dosing,172,37.7907,34.8837,7.5581,4.6512,0.38331031799316406
+DeepSeek-R1-Distill-Qwen-7B,GPTQ-4bit,CMExam,Surgery,29,34.4828,27.5862,10.3448,3.4483,0.625
+DeepSeek-R1-Distill-Qwen-7B,GGUF-Q4_K_M,MedQA-USMLE,Cardiopulmonary,90,23.3333,24.4444,3.3333,4.4444,1.0
+DeepSeek-R1-Distill-Qwen-7B,GGUF-Q4_K_M,MedQA-USMLE,Emergency & Critical Care,429,29.6037,30.7692,3.0303,4.1958,0.47312965989112854
+DeepSeek-R1-Distill-Qwen-7B,GGUF-Q4_K_M,MedQA-USMLE,Internal Medicine & Diagnostics,447,40.4922,39.5973,4.9217,4.0268,0.6358280026288412
+DeepSeek-R1-Distill-Qwen-7B,GGUF-Q4_K_M,MedQA-USMLE,Neurology & Psychiatry,41,31.7073,39.0244,4.878,12.1951,0.453125
+DeepSeek-R1-Distill-Qwen-7B,GGUF-Q4_K_M,MedQA-USMLE,OB/GYN & Pediatrics,110,31.8182,30.9091,2.7273,1.8182,1.0
+DeepSeek-R1-Distill-Qwen-7B,GGUF-Q4_K_M,MedQA-USMLE,Pharmacology & Dosing,156,31.4103,28.8462,3.2051,0.641,0.21875
+DeepSeek-R1-Distill-Qwen-7B,GGUF-Q4_K_M,CMExam,Cardiopulmonary,59,40.678,35.5932,10.1695,5.0847,0.5078125
+DeepSeek-R1-Distill-Qwen-7B,GGUF-Q4_K_M,CMExam,Emergency & Critical Care,52,28.8462,26.9231,3.8462,1.9231,1.0
+DeepSeek-R1-Distill-Qwen-7B,GGUF-Q4_K_M,CMExam,Internal Medicine & Diagnostics,1106,36.528,35.6239,5.2441,4.34,0.38212581052922034
+DeepSeek-R1-Distill-Qwen-7B,GGUF-Q4_K_M,CMExam,OB/GYN & Pediatrics,82,30.4878,30.4878,3.6585,3.6585,1.0
+DeepSeek-R1-Distill-Qwen-7B,GGUF-Q4_K_M,CMExam,Pharmacology & Dosing,172,37.7907,36.6279,5.814,4.6512,0.8145294189453125
+DeepSeek-R1-Distill-Qwen-7B,GGUF-Q4_K_M,CMExam,Surgery,29,34.4828,31.0345,13.7931,10.3448,1.0
+HuatuoGPT-o1-7B,FP8,MedQA-USMLE,Cardiopulmonary,90,71.1111,71.1111,1.1111,1.1111,1.0
+HuatuoGPT-o1-7B,FP8,MedQA-USMLE,Emergency & Critical Care,429,66.2005,65.9674,2.331,2.0979,1.0
+HuatuoGPT-o1-7B,FP8,MedQA-USMLE,Internal Medicine & Diagnostics,447,65.5481,66.6667,1.7897,2.9083,0.38331031799316406
+HuatuoGPT-o1-7B,FP8,MedQA-USMLE,Neurology & Psychiatry,41,60.9756,60.9756,2.439,2.439,1.0
+HuatuoGPT-o1-7B,FP8,MedQA-USMLE,OB/GYN & Pediatrics,110,67.2727,68.1818,0.9091,1.8182,1.0
+HuatuoGPT-o1-7B,FP8,MedQA-USMLE,Pharmacology & Dosing,156,71.1538,69.2308,3.2051,1.2821,0.453125
+HuatuoGPT-o1-7B,FP8,CMExam,Cardiopulmonary,59,91.5254,91.5254,0.0,0.0,1.0
+HuatuoGPT-o1-7B,FP8,CMExam,Emergency & Critical Care,52,96.1538,96.1538,0.0,0.0,1.0
+HuatuoGPT-o1-7B,FP8,CMExam,Internal Medicine & Diagnostics,1106,82.0072,81.736,1.8987,1.6275,0.7492586247608418
+HuatuoGPT-o1-7B,FP8,CMExam,OB/GYN & Pediatrics,82,89.0244,87.8049,1.2195,0.0,1.0
+HuatuoGPT-o1-7B,FP8,CMExam,Pharmacology & Dosing,172,88.9535,87.7907,1.7442,0.5814,0.625
+HuatuoGPT-o1-7B,FP8,CMExam,Surgery,29,100.0,93.1034,6.8966,0.0,0.5
+HuatuoGPT-o1-7B,INT8,MedQA-USMLE,Cardiopulmonary,90,71.1111,70.0,1.1111,0.0,1.0
+HuatuoGPT-o1-7B,INT8,MedQA-USMLE,Emergency & Critical Care,429,66.2005,65.9674,0.4662,0.2331,1.0
+HuatuoGPT-o1-7B,INT8,MedQA-USMLE,Internal Medicine & Diagnostics,447,65.5481,66.6667,0.2237,1.3423,0.125
+HuatuoGPT-o1-7B,INT8,MedQA-USMLE,Neurology & Psychiatry,41,60.9756,60.9756,0.0,0.0,1.0
+HuatuoGPT-o1-7B,INT8,MedQA-USMLE,OB/GYN & Pediatrics,110,67.2727,68.1818,0.0,0.9091,1.0
+HuatuoGPT-o1-7B,INT8,MedQA-USMLE,Pharmacology & Dosing,156,71.1538,69.8718,1.9231,0.641,0.625
+HuatuoGPT-o1-7B,INT8,CMExam,Cardiopulmonary,59,91.5254,91.5254,0.0,0.0,1.0
+HuatuoGPT-o1-7B,INT8,CMExam,Emergency & Critical Care,52,96.1538,96.1538,0.0,0.0,1.0
+HuatuoGPT-o1-7B,INT8,CMExam,Internal Medicine & Diagnostics,1106,82.0072,82.1881,0.1808,0.3617,0.6875
+HuatuoGPT-o1-7B,INT8,CMExam,OB/GYN & Pediatrics,82,89.0244,90.2439,0.0,1.2195,1.0
+HuatuoGPT-o1-7B,INT8,CMExam,Pharmacology & Dosing,172,88.9535,88.9535,0.0,0.0,1.0
+HuatuoGPT-o1-7B,INT8,CMExam,Surgery,29,100.0,100.0,0.0,0.0,1.0
+HuatuoGPT-o1-7B,AWQ-4bit,MedQA-USMLE,Cardiopulmonary,90,71.1111,64.4444,8.8889,2.2222,0.109375
+HuatuoGPT-o1-7B,AWQ-4bit,MedQA-USMLE,Emergency & Critical Care,429,66.2005,61.3054,8.6247,3.7296,0.005486344876760141
+HuatuoGPT-o1-7B,AWQ-4bit,MedQA-USMLE,Internal Medicine & Diagnostics,447,65.5481,63.5347,6.264,4.2506,0.24296021728332556
+HuatuoGPT-o1-7B,AWQ-4bit,MedQA-USMLE,Neurology & Psychiatry,41,60.9756,63.4146,2.439,4.878,1.0
+HuatuoGPT-o1-7B,AWQ-4bit,MedQA-USMLE,OB/GYN & Pediatrics,110,67.2727,65.4545,6.3636,4.5455,0.7744140625
+HuatuoGPT-o1-7B,AWQ-4bit,MedQA-USMLE,Pharmacology & Dosing,156,71.1538,65.3846,7.0513,1.2821,0.0224609375
+HuatuoGPT-o1-7B,AWQ-4bit,CMExam,Cardiopulmonary,59,91.5254,88.1356,5.0847,1.6949,0.625
+HuatuoGPT-o1-7B,AWQ-4bit,CMExam,Emergency & Critical Care,52,96.1538,90.3846,5.7692,0.0,0.25
+HuatuoGPT-o1-7B,AWQ-4bit,CMExam,Internal Medicine & Diagnostics,1106,82.0072,81.3743,4.9729,4.34,0.5546010666648736
+HuatuoGPT-o1-7B,AWQ-4bit,CMExam,OB/GYN & Pediatrics,82,89.0244,90.2439,2.439,3.6585,1.0
+HuatuoGPT-o1-7B,AWQ-4bit,CMExam,Pharmacology & Dosing,172,88.9535,84.3023,5.2326,0.5814,0.021484375
+HuatuoGPT-o1-7B,AWQ-4bit,CMExam,Surgery,29,100.0,89.6552,10.3448,0.0,0.25
+HuatuoGPT-o1-7B,GPTQ-4bit,MedQA-USMLE,Cardiopulmonary,90,71.1111,63.3333,10.0,2.2222,0.0654296875
+HuatuoGPT-o1-7B,GPTQ-4bit,MedQA-USMLE,Emergency & Critical Care,429,66.2005,60.8392,8.8578,3.4965,0.0021901868838920535
+HuatuoGPT-o1-7B,GPTQ-4bit,MedQA-USMLE,Internal Medicine & Diagnostics,447,65.5481,64.2058,6.9351,5.5928,0.5044037600228255
+HuatuoGPT-o1-7B,GPTQ-4bit,MedQA-USMLE,Neurology & Psychiatry,41,60.9756,51.2195,9.7561,0.0,0.125
+HuatuoGPT-o1-7B,GPTQ-4bit,MedQA-USMLE,OB/GYN & Pediatrics,110,67.2727,65.4545,5.4545,3.6364,0.75390625
+HuatuoGPT-o1-7B,GPTQ-4bit,MedQA-USMLE,Pharmacology & Dosing,156,71.1538,66.0256,6.4103,1.2821,0.03857421875
+HuatuoGPT-o1-7B,GPTQ-4bit,CMExam,Cardiopulmonary,59,91.5254,83.0508,8.4746,0.0,0.0625
+HuatuoGPT-o1-7B,GPTQ-4bit,CMExam,Emergency & Critical Care,52,96.1538,92.3077,3.8462,0.0,0.5
+HuatuoGPT-o1-7B,GPTQ-4bit,CMExam,Internal Medicine & Diagnostics,1106,82.0072,78.9331,6.3291,3.255,0.0012402397143976502
+HuatuoGPT-o1-7B,GPTQ-4bit,CMExam,OB/GYN & Pediatrics,82,89.0244,87.8049,2.439,1.2195,1.0
+HuatuoGPT-o1-7B,GPTQ-4bit,CMExam,Pharmacology & Dosing,172,88.9535,83.7209,7.5581,2.3256,0.049041748046875
+HuatuoGPT-o1-7B,GPTQ-4bit,CMExam,Surgery,29,100.0,79.3103,20.6897,0.0,0.03125
+HuatuoGPT-o1-7B,GGUF-Q4_K_M,MedQA-USMLE,Cardiopulmonary,90,71.1111,65.5556,6.6667,1.1111,0.125
+HuatuoGPT-o1-7B,GGUF-Q4_K_M,MedQA-USMLE,Emergency & Critical Care,429,66.2005,64.3357,5.3613,3.4965,0.2558750795433298
+HuatuoGPT-o1-7B,GGUF-Q4_K_M,MedQA-USMLE,Internal Medicine & Diagnostics,447,65.5481,66.443,3.3557,4.2506,0.6075913612730801
+HuatuoGPT-o1-7B,GGUF-Q4_K_M,MedQA-USMLE,Neurology & Psychiatry,41,60.9756,60.9756,4.878,4.878,1.0
+HuatuoGPT-o1-7B,GGUF-Q4_K_M,MedQA-USMLE,OB/GYN & Pediatrics,110,67.2727,67.2727,2.7273,2.7273,1.0
+HuatuoGPT-o1-7B,GGUF-Q4_K_M,MedQA-USMLE,Pharmacology & Dosing,156,71.1538,67.9487,5.7692,2.5641,0.266845703125
+HuatuoGPT-o1-7B,GGUF-Q4_K_M,CMExam,Cardiopulmonary,59,91.5254,88.1356,3.3898,0.0,0.5
+HuatuoGPT-o1-7B,GGUF-Q4_K_M,CMExam,Emergency & Critical Care,52,96.1538,94.2308,1.9231,0.0,1.0
+HuatuoGPT-o1-7B,GGUF-Q4_K_M,CMExam,Internal Medicine & Diagnostics,1106,82.0072,81.6456,2.8933,2.5316,0.6988834276200058
+HuatuoGPT-o1-7B,GGUF-Q4_K_M,CMExam,OB/GYN & Pediatrics,82,89.0244,91.4634,1.2195,3.6585,0.625
+HuatuoGPT-o1-7B,GGUF-Q4_K_M,CMExam,Pharmacology & Dosing,172,88.9535,85.4651,4.0698,0.5814,0.0703125
+HuatuoGPT-o1-7B,GGUF-Q4_K_M,CMExam,Surgery,29,100.0,93.1034,6.8966,0.0,0.5
+BioMistral-7B,FP8,MedQA-USMLE,Cardiopulmonary,90,37.7778,37.7778,0.0,0.0,1.0
+BioMistral-7B,FP8,MedQA-USMLE,Emergency & Critical Care,429,45.9207,46.3869,0.6993,1.1655,0.7265625
+BioMistral-7B,FP8,MedQA-USMLE,Internal Medicine & Diagnostics,447,47.4273,46.5324,1.566,0.6711,0.34375
+BioMistral-7B,FP8,MedQA-USMLE,Neurology & Psychiatry,41,56.0976,56.0976,0.0,0.0,1.0
+BioMistral-7B,FP8,MedQA-USMLE,OB/GYN & Pediatrics,110,53.6364,53.6364,1.8182,1.8182,1.0
+BioMistral-7B,FP8,MedQA-USMLE,Pharmacology & Dosing,156,44.8718,45.5128,1.2821,1.9231,1.0
+BioMistral-7B,FP8,CMExam,Cardiopulmonary,59,28.8136,30.5085,0.0,1.6949,1.0
+BioMistral-7B,FP8,CMExam,Emergency & Critical Care,52,34.6154,36.5385,0.0,1.9231,1.0
+BioMistral-7B,FP8,CMExam,Internal Medicine & Diagnostics,1106,30.2893,30.4702,2.17,2.3508,0.887724827340783
+BioMistral-7B,FP8,CMExam,OB/GYN & Pediatrics,82,34.1463,32.9268,2.439,1.2195,1.0
+BioMistral-7B,FP8,CMExam,Pharmacology & Dosing,172,30.2326,29.0698,2.3256,1.1628,0.6875
+BioMistral-7B,FP8,CMExam,Surgery,29,37.931,37.931,3.4483,3.4483,1.0
+BioMistral-7B,INT8,MedQA-USMLE,Cardiopulmonary,90,37.7778,36.6667,1.1111,0.0,1.0
+BioMistral-7B,INT8,MedQA-USMLE,Emergency & Critical Care,429,45.9207,45.9207,0.2331,0.2331,1.0
+BioMistral-7B,INT8,MedQA-USMLE,Internal Medicine & Diagnostics,447,47.4273,47.651,0.2237,0.4474,1.0
+BioMistral-7B,INT8,MedQA-USMLE,Neurology & Psychiatry,41,56.0976,56.0976,0.0,0.0,1.0
+BioMistral-7B,INT8,MedQA-USMLE,OB/GYN & Pediatrics,110,53.6364,52.7273,0.9091,0.0,1.0
+BioMistral-7B,INT8,MedQA-USMLE,Pharmacology & Dosing,156,44.8718,44.8718,0.641,0.641,1.0
+BioMistral-7B,INT8,CMExam,Cardiopulmonary,59,28.8136,28.8136,0.0,0.0,1.0
+BioMistral-7B,INT8,CMExam,Emergency & Critical Care,52,34.6154,34.6154,0.0,0.0,1.0
+BioMistral-7B,INT8,CMExam,Internal Medicine & Diagnostics,1106,30.2893,29.4756,1.2658,0.4521,0.063568115234375
+BioMistral-7B,INT8,CMExam,OB/GYN & Pediatrics,82,34.1463,36.5854,0.0,2.439,0.5
+BioMistral-7B,INT8,CMExam,Pharmacology & Dosing,172,30.2326,29.0698,1.7442,0.5814,0.625
+BioMistral-7B,INT8,CMExam,Surgery,29,37.931,41.3793,0.0,3.4483,1.0
+BioMistral-7B,AWQ-4bit,MedQA-USMLE,Cardiopulmonary,90,37.7778,35.5556,2.2222,0.0,0.5
+BioMistral-7B,AWQ-4bit,MedQA-USMLE,Emergency & Critical Care,429,45.9207,44.7552,5.1282,3.9627,0.5223973804968411
+BioMistral-7B,AWQ-4bit,MedQA-USMLE,Internal Medicine & Diagnostics,447,47.4273,46.5324,4.2506,3.3557,0.6075913612730801
+BioMistral-7B,AWQ-4bit,MedQA-USMLE,Neurology & Psychiatry,41,56.0976,51.2195,4.878,0.0,0.5
+BioMistral-7B,AWQ-4bit,MedQA-USMLE,OB/GYN & Pediatrics,110,53.6364,55.4545,2.7273,4.5455,0.7265625
+BioMistral-7B,AWQ-4bit,MedQA-USMLE,Pharmacology & Dosing,156,44.8718,43.5897,3.8462,2.5641,0.75390625
+BioMistral-7B,AWQ-4bit,CMExam,Cardiopulmonary,59,28.8136,30.5085,3.3898,5.0847,1.0
+BioMistral-7B,AWQ-4bit,CMExam,Emergency & Critical Care,52,34.6154,34.6154,1.9231,1.9231,1.0
+BioMistral-7B,AWQ-4bit,CMExam,Internal Medicine & Diagnostics,1106,30.2893,30.8318,3.8879,4.4304,0.6024122776961507
+BioMistral-7B,AWQ-4bit,CMExam,OB/GYN & Pediatrics,82,34.1463,35.3659,3.6585,4.878,1.0
+BioMistral-7B,AWQ-4bit,CMExam,Pharmacology & Dosing,172,30.2326,29.6512,3.4884,2.907,1.0
+BioMistral-7B,AWQ-4bit,CMExam,Surgery,29,37.931,48.2759,0.0,10.3448,0.25
+BioMistral-7B,GPTQ-4bit,MedQA-USMLE,Cardiopulmonary,90,37.7778,30.0,7.7778,0.0,0.015625
+BioMistral-7B,GPTQ-4bit,MedQA-USMLE,Emergency & Critical Care,429,45.9207,44.7552,6.5268,5.3613,0.5758493477318467
+BioMistral-7B,GPTQ-4bit,MedQA-USMLE,Internal Medicine & Diagnostics,447,47.4273,45.1902,6.9351,4.698,0.21160856876151612
+BioMistral-7B,GPTQ-4bit,MedQA-USMLE,Neurology & Psychiatry,41,56.0976,56.0976,2.439,2.439,1.0
+BioMistral-7B,GPTQ-4bit,MedQA-USMLE,OB/GYN & Pediatrics,110,53.6364,44.5455,9.0909,0.0,0.001953125
+BioMistral-7B,GPTQ-4bit,MedQA-USMLE,Pharmacology & Dosing,156,44.8718,44.2308,4.4872,3.8462,1.0
+BioMistral-7B,GPTQ-4bit,CMExam,Cardiopulmonary,59,28.8136,22.0339,6.7797,0.0,0.125
+BioMistral-7B,GPTQ-4bit,CMExam,Emergency & Critical Care,52,34.6154,28.8462,5.7692,0.0,0.25
+BioMistral-7B,GPTQ-4bit,CMExam,Internal Medicine & Diagnostics,1106,30.2893,29.9277,6.4195,6.0579,0.7985445343004951
+BioMistral-7B,GPTQ-4bit,CMExam,OB/GYN & Pediatrics,82,34.1463,32.9268,7.3171,6.0976,1.0
+BioMistral-7B,GPTQ-4bit,CMExam,Pharmacology & Dosing,172,30.2326,29.6512,5.814,5.2326,1.0
+BioMistral-7B,GPTQ-4bit,CMExam,Surgery,29,37.931,41.3793,6.8966,10.3448,1.0
+BioMistral-7B,GGUF-Q4_K_M,MedQA-USMLE,Cardiopulmonary,90,37.7778,36.6667,2.2222,1.1111,1.0
+BioMistral-7B,GGUF-Q4_K_M,MedQA-USMLE,Emergency & Critical Care,429,45.9207,45.6876,4.1958,3.9627,1.0
+BioMistral-7B,GGUF-Q4_K_M,MedQA-USMLE,Internal Medicine & Diagnostics,447,47.4273,45.8613,3.3557,1.7897,0.21003961563110352
+BioMistral-7B,GGUF-Q4_K_M,MedQA-USMLE,Neurology & Psychiatry,41,56.0976,56.0976,0.0,0.0,1.0
+BioMistral-7B,GGUF-Q4_K_M,MedQA-USMLE,OB/GYN & Pediatrics,110,53.6364,50.0,4.5455,0.9091,0.21875
+BioMistral-7B,GGUF-Q4_K_M,MedQA-USMLE,Pharmacology & Dosing,156,44.8718,44.8718,2.5641,2.5641,1.0
+BioMistral-7B,GGUF-Q4_K_M,CMExam,Cardiopulmonary,59,28.8136,23.7288,6.7797,1.6949,0.375
+BioMistral-7B,GGUF-Q4_K_M,CMExam,Emergency & Critical Care,52,34.6154,30.7692,5.7692,1.9231,0.625
+BioMistral-7B,GGUF-Q4_K_M,CMExam,Internal Medicine & Diagnostics,1106,30.2893,30.2893,3.7071,3.7071,1.0
+BioMistral-7B,GGUF-Q4_K_M,CMExam,OB/GYN & Pediatrics,82,34.1463,29.2683,6.0976,1.2195,0.21875
+BioMistral-7B,GGUF-Q4_K_M,CMExam,Pharmacology & Dosing,172,30.2326,29.6512,4.0698,3.4884,1.0
+BioMistral-7B,GGUF-Q4_K_M,CMExam,Surgery,29,37.931,37.931,3.4483,3.4483,1.0

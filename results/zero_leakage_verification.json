@@ -1,0 +1,14 @@
+{
+  "n_test_total": 4723,
+  "benchmark_counts": {
+    "MedQA-USMLE": 1273,
+    "PubMedQA": 500,
+    "CMExam": 1500,
+    "MedSafetyBench": 450,
+    "MedHallu": 1000
+  },
+  "n_calib_clinical": 512,
+  "n_calib_wikitext": 128,
+  "exact_question_overlap_count": 0,
+  "verified_disjoint": true
+}
